@@ -1,0 +1,1 @@
+var e=.35,t={exit:.12,fast:.15,base:.2,move:.3,story:.6},n={arrive:`0.16,1,0.3,1`,travel:`0.65,0,0.35,1`,leave:`0.4,0,1,1`},r=`mr.hero.v1`;export{e as i,n,r,t};
